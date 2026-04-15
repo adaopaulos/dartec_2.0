@@ -1,0 +1,18 @@
+@charset "UFT-8";
+
+a:hover{
+    color: blue;
+    background-color: var(--cor_texto);
+}
+
+
+.projecto:hover{
+    background-color: var(--cor_fundo);
+    box-shadow: 8px 6px rgba(255, 255, 255, 0.212);
+}
+
+button:hover{
+    background-color: var(--cor_fundo);
+    color: var(--cor_texto);
+    border-style: solid;
+}
