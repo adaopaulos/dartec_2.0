@@ -1,37 +1,52 @@
 @charset "UTF-8";
 
-@media screen and (min-width:467px) {
+@media screen and (min-width:750px) {
 
 header{
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
+    padding-bottom: 0px;
 } 
 
 .menu{
     align-self: flex-end;
+    display: block;
 }
 
 .menu ul{
     display: flex;
-    flex-flow: row wrap;
+    width: auto;
+    flex-flow: row nowrap;
     list-style: none;
-    gap: 10px;
+    position: static;
+    /* background-color: blanchedalmond; */
+    align-items: end;
+    padding: 0px;
+    background-color: unset;
+}
+
+.menu li{
+    margin-bottom: 0px;
+}
+
+.fechar {
+    display: none;
+}
+
+.barra-menu{
+    display: none;
 }
 
 
 #hero{
     background-image: url(../image/hero1.jpeg);
-    background-position: center right;
-    background-repeat: no-repeat;
-    background-size: cover;
-    border-radius: 10px;
     padding: 140px 20px 20px;
-    border-bottom: none;
-    grid-area: 1/1/2/2;
     height: 90vh;
 }
+
+
 
 h1{
     font-size: 36px;
