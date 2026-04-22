@@ -9,11 +9,6 @@ header{
     align-items: center;
 } 
 
-
-.fa-list{
-    display: none;
-}
-
 .menu{
     align-self: flex-end;
 }

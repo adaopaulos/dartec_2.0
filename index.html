@@ -7,25 +7,30 @@
     <link rel="shortcut icon" href="image/favic.png" type="image/png">
     <script src="https://kit.fontawesome.com/e8c4f24b3b.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style/telapequena.css">
-    <link rel="stylesheet" href="style/principal.css">
+    <!-- <link rel="stylesheet" href="style/principal.css"> -->
     <link rel="stylesheet" href="style/animacao.css">
 </head>
 <body>
     <header >
         <div class="logo">
-            <img src="image/logo.png" alt="">
+            <img src="image/logo.png" alt="logo da dartec">
             <span>Dartec</span>
+        </div>
+        
+        <div class="barra-menu" id="abrir-menu" onclick="controlar_menu()">
+            <div class="linha"></div>
+            <div class="linha"></div>
+            <div class="linha"></div>
         </div>
 
         <nav class="menu" id="home">
-            <i class="fa-solid fa-list" ></i>
             <ul>
                 <li><a href="#home">Início</a></li>
                 <li><a href="#servicos">Serviços</a></li>
                 <li><a href="#portfolio_cards">Portfólio</a></li>
                 <li><a href="page/termos.html" target="_self">Sobre</a></li>
                 <li><a href="#contactos">Contacto</a></li>
-
+                <li class="fechar" onclick="controlar_menu()">Sair</li>
             </ul>
         </nav>
     </header>
@@ -260,6 +265,10 @@
         </div>
       </div>
     </footer>
-    
+
+
+
+
+    <script src="js/menu.js"></script>
 </body>
 </html>

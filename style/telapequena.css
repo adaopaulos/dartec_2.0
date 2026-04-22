@@ -22,13 +22,8 @@ body{
    font-size:17px;
    line-height: 1.3;
    color: var(--cor_texto);
-   border-radius: 12px;
-   transition: all 0.4s;
-   transition-timing-function: ease;
    background-color: var(--cor_secundario);
-
 }
-
 
 /* conficuração do header  */
 header{
@@ -42,6 +37,16 @@ header{
     font-family: "Noto Serif", serif;
     font-weight: normal;
 }
+
+.barra-menu div{
+    height: 4px;
+    background-color: var(--cor_texto);
+    margin: 5px;
+    width: 40px;
+    cursor: pointer;
+}
+
+
 
 
 div.logo{
@@ -64,19 +69,31 @@ div.logo span{
 }
 
 /* configuração do menu  */
+.menu{
+    transition-duration: 10s;
+    display: none;
+
+}
 
 .menu ul{
-    display: none;
-    flex-flow: column nowrap;
     list-style: none;
-    gap: 16px;
+    position: absolute;
+    right: 0;
+    top: 20px;
+    width: 200px;
+    padding: 10px;
+    background-color: var(--cor_secundario);
 }
 
 .menu li{
-    /* flex: 0 0 60px; */
     text-align: center;
     padding: 2px;
+    margin-bottom: 30px;
     border-radius: 4px;
+}
+
+.menu .fechar{
+    cursor:crosshair;
 }
 
 header a{
@@ -84,7 +101,14 @@ header a{
     text-decoration: none;
     color: var(--cor_texto); 
     border-radius: 4px; 
+    width: 100px;
 } 
+
+a:hover{
+    background-color: var(--cor_texto);
+    color: var(--cor_fundo);
+    transition-duration: 0.2s;
+}
 
 /* configuração do conteúdo principal  */
 
@@ -92,7 +116,6 @@ main{
     font-family: "Noto Serif", serif;
     font-weight: normal;
     background-color: var(--cor_fundo);
-    /* background-image: url(imagem/fundo1.jpeg); */
     background-repeat: no-repeat;
     background-size: cover;
     background-attachment: fixed;
@@ -101,7 +124,7 @@ main{
     display: grid;
     grid-template-columns: 1fr;
     grid-template-rows:repeat(5,auto) 200px;
-    gap: 15px;
+    gap: 12px;
     justify-content: center;
     border-radius: 10px;
     margin:1px 10px;
@@ -115,6 +138,7 @@ main{
     background-repeat: no-repeat;
     background-size: cover;
     border-radius: 10px;
+
     border-bottom: none;
     padding: 10px;
     grid-area: 1/1/2/2;
@@ -158,8 +182,14 @@ button{
     color: var(--cor_texto);
     background-color: var(--cor_destaque); 
     border: none;
+    transition-duration: 0.2s;
 }
 
+button:hover{
+    background-color: var(--cor_fundo);
+    color: var(--cor_texto);
+    border-style: solid;
+}
  /* confuração da section serviços */
 
 #servicos{
@@ -263,7 +293,15 @@ div.texto_n{
     border: 1px solid rgba(255,255,255,0.1);
     margin: 7px;
     padding: 2px;
+    transition-duration: 0.2s;
 }
+
+.projecto:hover{
+    background-color: var(--cor_fundo);
+    box-shadow: 8px 6px 2px rgba(255, 255, 255, 0.212);
+}
+
+
 
 .imagepro1 img{
     max-width: 290px;
